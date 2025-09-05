@@ -1,5 +1,5 @@
 # LiveSplitOne_Websocket_Stuff
-All the stuff I wrote trying to get my websockets to work
+All the stuff I wrote trying to get websockets to livesplitone timer commands working on my machine.
 
 ## Autosplit.lua
 I'm playing Super Mario 64 Coop Deluxe. I've previously tried to play sm64 on a Speedrun.com approved emulator, but
